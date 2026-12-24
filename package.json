@@ -1,0 +1,25 @@
+{
+  "name": "cosmicrepository.app",
+  "version": "1.0.0",
+  "description": "cosmic repository app",
+  "keywords": [
+    "cosmic repository",
+    "josh yates"
+  ],
+  "license": "UNLICENSED",
+  "author": "josh yates",
+  "type": "module",
+  "main": "publican.config.js",
+  "imports": {
+    "#lib/*": "./lib/*"
+  },
+  "scripts": {
+    "build": "node --env-file=.env.dev --env-file=.env.prod ./publican.config.js",
+    "start": "node --env-file=.env.dev ./publican.config.js"
+  },
+  "dependencies": {
+    "livelocalhost": "^1.2.7",
+    "publican": "^0.12.4",
+    "staticsearch": "^0.9.2"
+  }
+}
