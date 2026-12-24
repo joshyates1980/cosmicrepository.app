@@ -25,7 +25,7 @@ publican.config.dirPages.template = env('TEMPLATE_LIST', 'list.html');
 publican.config.tagPages.template = env('TEMPLATE_TAG', 'tag.html');
 
 // slug replacement - remove YYYY-MM-DD_
-publican.config.slugReplace.set(/\d{4}-\d{2}-\d{2}_/g, '');
+//publican.config.slugReplace.set(/\d{4}-\d{2}-\d{2}_/g, '');
 
 // disable syntax highlighting
 publican.config.markdownOptions.prism = false;
