@@ -1,0 +1,395 @@
+[
+  {
+    "cardname": "THE FOOL",
+    "carddesc": "Super-consciousness",
+    "cardpic": "--ROOT--assets/img/tarot/major/00_key.png"
+  },
+  {
+    "cardname": "THE MAGICIAN",
+    "carddesc": "Principle of Attention",
+    "cardpic": "--ROOT--assets/img/tarot/major/01_key.png"
+  },
+  {
+    "cardname": "HIGH PRIESTESS",
+    "carddesc": "Principle of Memory",
+    "cardpic": "--ROOT--assets/img/tarot/major/02_key.png"
+  },
+  {
+    "cardname": "THE EMPRESS",
+    "carddesc": "Principle of Imagination",
+    "cardpic": "--ROOT--assets/img/tarot/major/03_key.png"
+  },
+  {
+    "cardname": "THE EMPEROR",
+    "carddesc": "Principle of Reason",
+    "cardpic": "--ROOT--assets/img/tarot/major/04_key.png"
+  },
+  {
+    "cardname": "THE HIEROPHANT",
+    "carddesc": "Principle of Intuition",
+    "cardpic": "--ROOT--assets/img/tarot/major/05_key.png"
+  },
+  {
+    "cardname": "THE LOVERS",
+    "carddesc": "Principle of Discernment",
+    "cardpic": "--ROOT--assets/img/tarot/major/06_key.png"
+  },
+  {
+    "cardname": "THE CHARIOT",
+    "carddesc": "Principle of Speech",
+    "cardpic": "--ROOT--assets/img/tarot/major/07_key.png"
+  },
+  {
+    "cardname": "STRENGTH",
+    "carddesc": "Agency of Suggestion",
+    "cardpic": "--ROOT--assets/img/tarot/major/08_key.png"
+  },
+  {
+    "cardname": "THE HERMIT",
+    "carddesc": "Agency of Response",
+    "cardpic": "--ROOT--assets/img/tarot/major/09_key.png"
+  },
+  {
+    "cardname": "WHEEL OF FORTUNE",
+    "carddesc": "Agency of Grasp",
+    "cardpic": "--ROOT--assets/img/tarot/major/10_key.png"
+  },
+  {
+    "cardname": "JUSTICE",
+    "carddesc": "Agency of Action",
+    "cardpic": "--ROOT--assets/img/tarot/major/11_key.png"
+  },
+  {
+    "cardname": "HANGED MAN",
+    "carddesc": "Agency of Reversal",
+    "cardpic": "--ROOT--assets/img/tarot/major/12_key.png"
+  },
+  {
+    "cardname": "DEATH",
+    "carddesc": "Agency of Motion",
+    "cardpic": "--ROOT--assets/img/tarot/major/13_key.png"
+  },
+  {
+    "cardname": "TEMPERANCE",
+    "carddesc": "Agency of Verification",
+    "cardpic": "--ROOT--assets/img/tarot/major/14_key.png"
+  },
+  {
+    "cardname": "THE DEVIL",
+    "carddesc": "Effect of Appearance",
+    "cardpic": "--ROOT--assets/img/tarot/major/15_key.png"
+  },
+  {
+    "cardname": "THE TOWER",
+    "carddesc": "Effect of Awakening",
+    "cardpic": "--ROOT--assets/img/tarot/major/16_key.png"
+  },
+  {
+    "cardname": "THE STAR",
+    "carddesc": "Effect of Meditation",
+    "cardpic": "--ROOT--assets/img/tarot/major/17_key.png"
+  },
+  {
+    "cardname": "THE MOON",
+    "carddesc": "Effect of Organization",
+    "cardpic": "--ROOT--assets/img/tarot/major/18_key.png"
+  },
+  {
+    "cardname": "THE SUN",
+    "carddesc": "Effect of Regeneration",
+    "cardpic": "--ROOT--assets/img/tarot/major/19_key.png"
+  },
+  {
+    "cardname": "JUDGEMENT",
+    "carddesc": "Effect of Realization",
+    "cardpic": "--ROOT--assets/img/tarot/major/20_key.png"
+  },
+  {
+    "cardname": "THE WORLD",
+    "carddesc": "Effect of Signature",
+    "cardpic": "--ROOT--assets/img/tarot/major/21_key.png"
+  },
+  {
+    "cardname": "TWO OF CUPS ",
+    "carddesc": "Lord of Love",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/02_of_Cups.png"
+  },
+  {
+    "cardname": "THREE OF CUPS",
+    "carddesc": "Lord of Abundance",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/03_of_Cups.png"
+  },
+  {
+    "cardname": "FOUR OF CUPS",
+    "carddesc": "Lord of Pleasure",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/04_of_Cups.png"
+  },
+  {
+    "cardname": "FIVE OF CUPS",
+    "carddesc": "Lord of Loss in Pleasure",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/05_of_Cups.png"
+  },
+  {
+    "cardname": "SIX OF CUPS",
+    "carddesc": "Lord of Joy",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/06_of_Cups.png"
+  },
+  {
+    "cardname": "SEVEN OF CUPS",
+    "carddesc": "Lord of Illusory Success",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/07_of_Cups.png"
+  },
+  {
+    "cardname": "EIGHT OF CUPS",
+    "carddesc": "Lord of Abandoned Success",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/08_of_Cups.png"
+  },
+  {
+    "cardname": "NINE OF CUPS",
+    "carddesc": "Lord of Material Happiness",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/09_of_Cups.png"
+  },
+  {
+    "cardname": "TEN OF CUPS",
+    "carddesc": "Lord of Perfected Success",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/10_of_Cups.png"
+  },
+  {
+    "cardname": "ACE OF CUPS",
+    "carddesc": "Root Power of Water",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/Ace_of_Cups.png"
+  },
+  {
+    "cardname": "KING OF CUPS",
+    "carddesc": "Earth Power of Water",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/King_of_Cups.png"
+  },
+  {
+    "cardname": "QUEEN OF CUPS",
+    "carddesc": "Water Power of Water",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/Queen_of_Cups.png"
+  },
+  {
+    "cardname": "KNIGHT OF CUPS",
+    "carddesc": "Fire Power of Water",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/Knight_of_Cups.png"
+  },
+  {
+    "cardname": "PAGE OF CUPS",
+    "carddesc": "Air Power of Water",
+    "cardpic": "--ROOT--assets/img/tarot/minor/cups/Page_of_Cups.png"
+  },
+  {
+    "cardname": "TWO OF PENTACLES",
+    "carddesc": "Lord of Harmonious Change",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/02_of_Pentacles.png"
+  },
+  {
+    "cardname": "THREE OF PENTACLES",
+    "carddesc": "Lord of Material Works",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/03_of_Pentacles.png"
+  },
+  {
+    "cardname": "FOUR OF PENTACLES",
+    "carddesc": "Lord of Earthy Power",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/04_of_Pentacles.png"
+  },
+  {
+    "cardname": "FIVE OF PENTACLES",
+    "carddesc": "Lord of Earthy Trouble",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/05_of_Pentacles.png"
+  },
+  {
+    "cardname": "SIX OF PENTACLES",
+    "carddesc": "Lord of Material Success",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/06_of_Pentacles.png"
+  },
+  {
+    "cardname": "SEVEN OF PENTACLES",
+    "carddesc": "Lord of Success Unfulfilled",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/07_of_Pentacles.png"
+  },
+  {
+    "cardname": "EIGHT OF PENTACLES",
+    "carddesc": "Lord of Prudence",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/08_of_Pentacles.png"
+  },
+  {
+    "cardname": "NINE OF PENTACLES",
+    "carddesc": "Lord of Material Gain",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/09_of_Pentacles.png"
+  },
+  {
+    "cardname": "TEN OF PENTACLES",
+    "carddesc": "Lord of Wealth",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/10_of_Pentacles.png"
+  },
+  {
+    "cardname": "ACE OF PENTACLES",
+    "carddesc": "Root Power of Earth",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/Ace_of_Pentacles.png"
+  },
+  {
+    "cardname": "KING OF PENTACLES",
+    "carddesc": "Earth Power of Earth",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/King_of_Pentacles.png"
+  },
+  {
+    "cardname": "QUEEN OF PENTACLES",
+    "carddesc": "Water Power of Earth",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/Queen_of_Pentacles.png"
+  },
+  {
+    "cardname": "KNIGHT OF PENTACLES",
+    "carddesc": "Fire Power of Earth",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/Knight_of_Pentacles.png"
+  },
+  {
+    "cardname": "PAGE OF PENTACLES",
+    "carddesc": "Air Power of Earth",
+    "cardpic": "--ROOT--assets/img/tarot/minor/pentacles/Page_of_Pentacles.png"
+  },
+  {
+    "cardname": "TWO OF SWORDS",
+    "carddesc": "Lord of Peace Restored",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/02_of_Swords.png"
+  },
+  {
+    "cardname": "THREE OF SWORDS",
+    "carddesc": "Lord of Sorrow",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/03_of_Swords.png"
+  },
+  {
+    "cardname": "FOUR OF SWORDS",
+    "carddesc": "Lord of Rest from Strife",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/04_of_Swords.png"
+  },
+  {
+    "cardname": "FIVE OF SWORDS",
+    "carddesc": "Lord of Defeat",
+    "cardpic": ".--ROOT--assets/img/tarot/minor/swords/05_of_Swords.png"
+  },
+  {
+    "cardname": "SIX OF SWORDS",
+    "carddesc": "Lord of Earned Success",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/06_of_Swords.png"
+  },
+  {
+    "cardname": "SEVEN OF SWORDS",
+    "carddesc": "Lord of Unstable Effort",
+    "cardpic": ".--ROOT--assets/img/tarot/minor/swords/07_of_Swords.png"
+  },
+  {
+    "cardname": "EIGHT OF SWORDS",
+    "carddesc": "Lord of Shortened Force",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/08_of_Swords.png"
+  },
+  {
+    "cardname": "NINE OF SWORDS",
+    "carddesc": "Lord of Despair",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/09_of_Swords.png"
+  },
+  {
+    "cardname": "TEN OF SWORDS",
+    "carddesc": "Lord of Ruin",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/10_of_Swords.png"
+  },
+  {
+    "cardname": "ACE OF SWORDS",
+    "carddesc": "Root Power of Air",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/Ace_of_Swords.png"
+  },
+  {
+    "cardname": "KING OF SWORDS",
+    "carddesc": "Earth Power of Air",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/King_of_Swords.png"
+  },
+  {
+    "cardname": "QUEEN OF SWORDS",
+    "carddesc": "Water Power of Air",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/Queen_of_Swords.png"
+  },
+  {
+    "cardname": "KNIGHT OF SWORDS",
+    "carddesc": "Fire Power of Air",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/Knight_of_Swords.png"
+  },
+  {
+    "cardname": "PAGE OF SWORDS",
+    "carddesc": "Air Power of Air",
+    "cardpic": "--ROOT--assets/img/tarot/minor/swords/Page_of_Swords.png"
+  },
+  {
+    "cardname": "ACE OF WANDS",
+    "carddesc": "Energy, strength, enterprise, principle, beginning.",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/Ace_of_Wands.png"
+  },
+  {
+    "cardname": "TWO OF WANDS",
+    "carddesc": "Lord of Dominion",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/02_of_Wands.png"
+  },
+  {
+    "cardname": "THREE OF WANDS",
+    "carddesc": "Lord of Established Strength",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/03_of_Wands.png"
+  },
+  {
+    "cardname": "FOUR OF WANDS",
+    "carddesc": "Lord of Perfected Work",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/04_of_Wands.png"
+  },
+  {
+    "cardname": "FIVE OF WANDS",
+    "carddesc": "Lord of Strife",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/05_of_Wands.png"
+  },
+  {
+    "cardname": "SIX OF WANDS",
+    "carddesc": "Lord of Victory",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/06_of_Wands.png"
+  },
+  {
+    "cardname": "SEVEN OF WANDS",
+    "carddesc": "Lord of Valor",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/07_of_Wands.png"
+  },
+  {
+    "cardname": "EIGHT OF WANDS",
+    "carddesc": "Lord of Swiftness",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/08_of_Wands.png"
+  },
+  {
+    "cardname": "NINE OF WANDS",
+    "carddesc": "Lord of Strength",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/09_of_Wands.png"
+  },
+  {
+    "cardname": "TEN OF WANDS",
+    "carddesc": "Lord of Oppression",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/10_of_Wands.png"
+  },
+  {
+    "cardname": "KING OF WANDS",
+    "carddesc": "Earth Power of Fire",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/King_of_Wands.png"
+  },
+  {
+    "cardname": "QUEEN OF WANDS",
+    "carddesc": "Water Power of Fire",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/Queen_of_Wands.png"
+  },
+  {
+    "cardname": "KNIGHT OF WANDS",
+    "carddesc": "Fire Power of Fire",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/Knight_of_Wands.png"
+  },
+  {
+    "cardname": "PAGE OF WANDS",
+    "carddesc": "Air Power of Fire",
+    "cardpic": "--ROOT--assets/img/tarot/minor/wands/Page_of_Wands.png"
+  }
+]
+
+
+

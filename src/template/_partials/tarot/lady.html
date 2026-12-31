@@ -1,0 +1,132 @@
+<div class="row gx-0">
+    <div class="col-xl-7 position-relative">
+        <div class="p-5">
+            <div class="display-5 fw-bold mb-3">Ask your question</div>
+            <div class="fs-13px mb-4 font-monospace">
+                <p>
+                    Be specific. Set your intention.
+                    Ask a question and select atleast one card or up to a four card spread.
+                    The attributions will be displayed for each card in the spread.
+                </p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="col-sm-10">
+                            <select class="form-select" id="num-cards" style="width: 200px;">
+                                <option value="1" style="color:#fff">One Card</option>
+                                <option value="2" style="color:#fff">Two Cards</option>
+                                <option value="3" style="color:#fff">Three Cards</option>
+                                <option value="4" style="color:#fff">Four Cards</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <button id="draw-cards-button" type="button" class="btn btn-primary btn-lg">
+                            Retrieve Message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<hr class="mb-4">
+
+<!-- BEGIN row -->
+<div class="row justify-content-center">
+    <!-- BEGIN col-12 -->
+    <div class="col-xl-12">
+        <!-- BEGIN row -->
+        <div class="row">
+            <!-- BEGIN col-9 -->
+            <div class="col-xl-12">
+                <!-- BEGIN #start -->
+                <div id="start" class="mb-5">
+                    <div class="card">
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="card-body">
+                                    <div id="card-container" class="flex flex-wrap justify-center">
+                                        <table class="table table-borderless">
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <div
+                                                            class="row col-lg-12 align-items-center border border-dark me-1 bg-body rounded">
+                                                            <div class="col-lg-3 d-flex align-items-center">
+                                                                <img id="card0" src="--ROOT--assets/img/tarot/card.jpg"
+                                                                    alt="">
+                                                            </div>
+                                                            <div class="col-lg-3 d-flex align-items-center pt-2">
+                                                                <img id="card1" src="--ROOT--assets/img/tarot/card.jpg"
+                                                                    alt="">
+                                                            </div>
+                                                            <div class="col-lg-3 d-flex align-items-center pt-2">
+                                                                <img id="card2" src="--ROOT--assets/img/tarot/card.jpg"
+                                                                    alt="">
+                                                            </div>
+                                                            <div class="col-lg-3 d-flex align-items-center pt-2">
+                                                                <img id="card3" src="--ROOT--assets/img/tarot/card.jpg"
+                                                                    alt="">
+                                                            </div>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="card-body">
+                                    <div id="card-attributes" class="flex flex-wrap justify-center">
+                                        <table class="table table-borderless">
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <div
+                                                            class="row col-lg-12 align-items-center border border-dark me-1 bg-body rounded">
+                                                            <div class="col-lg-3 d-flex align-items-center">
+                                                                <p id="attr0">
+
+                                                                </p>
+                                                            </div>
+                                                            <div class="col-lg-3 d-flex align-items-center">
+                                                                <p id="attr1">
+
+                                                                </p>
+                                                            </div>
+                                                            <div class="col-lg-3 d-flex align-items-center">
+                                                                <p id="attr2">
+
+                                                                </p>
+                                                            </div>
+                                                            <div class="col-lg-3 d-flex align-items-center">
+                                                                <p id="attr3">
+
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- END #start -->
+            </div>
+            <!-- END row -->
+        </div>
+        <!-- END col-10 -->
+    </div>
+    <!-- END row -->
+</div>
